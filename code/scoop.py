@@ -5,7 +5,7 @@ Lesson of 22 Dec 2026: SIMBAD, arXiv and the MPC were empty for two objects that
 import sys,re,glob,os,subprocess,requests,numpy as np,urllib.parse as up
 from requests.adapters import HTTPAdapter;from urllib3.util.retry import Retry
 S=requests.Session();S.mount('https://',HTTPAdapter(max_retries=Retry(total=4,backoff_factor=2,status_forcelist=[429,500,502,503,504])))
-R='/Users/piousvir/Documents/math/space/front/scoop/skydex_repo'
+R=os.environ.get('SKYDEX_REPO','./skydex_repo')  # local clone of the Skydex findings repo
 def skydex(ra,de,ids,r=25):
     o=[]
     for i in ids:o+=subprocess.run(['git','-C',R,'grep','-l','-F',i,'HEAD','--','findings'],capture_output=True,text=True).stdout.split()
