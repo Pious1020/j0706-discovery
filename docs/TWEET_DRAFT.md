@@ -1,6 +1,6 @@
 # Draft posts (not sent)
 
-Attach `figures/j0706_discovery.png` to post 1. Replace `<REPO URL>` once the repo is public.
+Attach `figures/j0706_discovery.png` to post 1. Replace `github.com/Pious1020/j0706-discovery` once the repo is public.
 Wording is deliberately "candidate": the data support the event, not the cause.
 
 **1/**
@@ -10,7 +10,7 @@ A quiet red dwarf 544 light-years away, 2MASS J07064804-5057505, switched on in 
 Two readings: a planet or planetesimal shredded near the star, or a hidden cold disc that restarted (the main rival). The star is catalogued; the 2019 switch-on isn't, as far as I can find. Calcium emission ~5 sigma, age ~50 Myr probable not proven.
 
 **3/**
-Built from WISE, Gaia DR4, TESS, SkyMapper, SPHEREx by AI agents (Claude) under my direction. I found no earlier report of the switch-on in arXiv, Zenodo, Skydex, ADS or the ESO archive. TNS, Gemini, rubin.community: couldn't check. Prior work? Tell me. Code/data: <REPO URL>
+Built from WISE, Gaia DR4, TESS, SkyMapper, SPHEREx by AI agents (Claude) under my direction. I found no earlier report of the switch-on in arXiv, Zenodo, Skydex, ADS or the ESO archive. TNS, Gemini, rubin.community: couldn't check. Prior work? Tell me. Code/data: github.com/Pious1020/j0706-discovery
 
 **4/**
 Ask: anyone with a southern optical spectrograph. Gaia DR4 5504778498598579968, G = 16.0, RA 106.70019 Dec -50.96405. Halpha profile, lithium, radial velocity would settle a lot.
@@ -40,7 +40,7 @@ a red dwarf 544 light-years away sat there as a boring bare star for 9 years. th
 two options: a planet got shredded next to the star, or a hidden cold disc restarted. the data can't split them. calcium emission is ~5 sigma, the ~50 Myr age is probable not proven. candidate, not a verdict.
 
 **3/**
-analysis by AI agents (claude) on public data, i steered. no earlier report of the switch-on in arxiv, zenodo, skydex, ADS, ESO archive. couldn't check TNS, gemini, rubin.community. if someone posted it already, tell me. code + data: <REPO URL>
+analysis by AI agents (claude) on public data, i steered. no earlier report of the switch-on in arxiv, zenodo, skydex, ADS, ESO archive. couldn't check TNS, gemini, rubin.community. if someone posted it already, tell me. code + data: github.com/Pious1020/j0706-discovery
 
 **4/**
 if you have a southern spectrograph: Gaia DR4 5504778498598579968, G=16.0, RA 106.70019 Dec -50.96405. halpha, lithium, RV would settle most of it.
