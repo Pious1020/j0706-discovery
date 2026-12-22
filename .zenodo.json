@@ -1,0 +1,32 @@
+{
+  "title": "J0706-5057: a quiet red dwarf that switched on hot dust and accretion signatures in mid-2019 (unrefereed candidate)",
+  "upload_type": "software",
+  "description": "<p>Archival analysis of 2MASS J07064804-5057505 (Gaia DR4 5504778498598579968), an M3.5 dwarf at 166.9 pc that was a bare star until April 2019 and then acquired hot (about 900 K) circumstellar dust, a near-ultraviolet and blue excess, and Ca II infrared triplet emission, as in Gaia DR4 epoch spectra. The dust is still present in SPHEREx data of 22 November 2026. Data: WISE/NEOWISE, Gaia DR4 epoch photometry, astrometry and spectra, TESS, SkyMapper DR4, SPHEREx.</p><p><b>Status: unrefereed candidate.</b> The cause is not established: a destroyed planet or planetesimal, or the restart of a hidden cold gas disc. The age (about 50 Myr) is probable, not established. Ca II emission is about 5 sigma. H-alpha is not constrained. No spectrum exists. A search for earlier reports (22 Dec 2026) found none in arXiv, Zenodo, Skydex, Sciscape, OpenAlex, GitHub, VSX, NASA ADS or the ESO raw archive; TNS, Gemini and rubin.community could not be checked.</p><p>The analysis was carried out with AI assistance (Claude, Anthropic) under the author's direction. This record contains the report, figures, code and small data tables.</p>",
+  "creators": [
+    {
+      "name": "Pious1020"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "M dwarf",
+    "circumstellar dust",
+    "accretion",
+    "WISE",
+    "NEOWISE",
+    "Gaia DR4",
+    "TESS",
+    "SPHEREx",
+    "variable star",
+    "archival",
+    "2MASS J07064804-5057505"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Pious1020/j0706-discovery",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

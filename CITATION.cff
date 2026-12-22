@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below and cite the underlying surveys (Gaia, WISE/NEOWISE, TESS, SkyMapper, SPHEREx)."
+title: "J0706-5057: a quiet red dwarf that switched on hot dust and accretion signatures in mid-2019 (unrefereed candidate)"
+type: software
+authors:
+  - alias: "Pious1020"
+repository-code: "https://github.com/Pious1020/j0706-discovery"
+license: MIT
+date-released: "2026-12-22"
+version: "0.1.0"
+keywords:
+  - M dwarf
+  - circumstellar dust
+  - accretion
+  - archival
+abstract: "Archival detection of the mid-2019 switch-on of hot dust and accretion-like signatures around the M3.5 dwarf 2MASS J07064804-5057505. Unrefereed; cause not established. Analysis carried out with AI assistance (Claude, Anthropic)."
