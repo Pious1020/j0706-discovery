@@ -41,6 +41,8 @@ use relative paths for `data/`, `out/` and `tess/`. TESS FITS cutouts (306 MB) a
 - Not excluded: an unresolved cool companion inside 0.35 au; a late accretion restart.
 - Not checked: Gemini archive (login required), AAVSO forum, private follow-up lists, ATel/RNAAS
   as of the time of writing.
+- The star itself is catalogued (SIMBAD emission-line star; VarWISE long-period variable). The 2019 switch-on is what we found no earlier report of.
+- Not checked at last run: TNS (403), SIMBAD (error), rubin.community, Gemini.
 - Search for prior work is a snapshot. Other people post similar finds within days.
 
 ## Credit
