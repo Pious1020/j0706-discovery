@@ -31,7 +31,7 @@ Ask: anyone with a southern optical spectrograph. Gaia DR4 5504778498598579968, 
 # Variant B: lowercase, blunt, hacker-ish (style guessed; the two X profiles could not be read)
 
 **1/** (attach figure)
-a red dwarf 544 light-years away sat there as a boring bare star for 9 years. then in mid-2019 it lit up: ~900 K dust, a big blue/UV excess, calcium flipping into emission. still glowing in nov 2026. dug out of public archives (WISE, Gaia DR4, TESS, SPHEREx). 2MASS J07064804-5057505
+a red dwarf 544 light-years away sat there as a boring bare star for 9 years. then in mid-2019 it lit up: ~900 K dust, a big blue/UV excess, calcium flipping into emission. still glowing in nov 2026. from public archives (WISE, Gaia, TESS). 2MASS J07064804-5057505
 
 **2/**
 two options: a planet got shredded next to the star, or a hidden cold disc restarted. the data can't split them. calcium emission is ~5 sigma, the ~50 Myr age is probable not proven. candidate, not a verdict.
