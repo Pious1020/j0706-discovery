@@ -25,3 +25,19 @@ Ask: anyone with a southern optical spectrograph. Gaia DR4 5504778498598579968, 
 2. Re-run `python3 code/scoop.py 106.70019 -50.96405 5504778498598579968 J07064804-5057505` right before posting.
 3. Optional: ATel (rapid, citable) or an RNAAS note.
 4. Optional: spectrum request (SOAR, SALT, ESO DDT, Las Cumbres) once public.
+
+---
+
+# Variant B: lowercase, blunt, hacker-ish (style guessed; the two X profiles could not be read)
+
+**1/** (attach figure)
+a red dwarf 544 light-years away sat there as a boring bare star for 9 years. then in mid-2019 it lit up: ~900 K dust, a big blue/UV excess, calcium flipping into emission. still glowing in nov 2026. dug out of public archives (WISE, Gaia DR4, TESS, SPHEREx). 2MASS J07064804-5057505
+
+**2/**
+two options: a planet got shredded next to the star, or a hidden cold disc restarted. the data can't split them. calcium emission is ~5 sigma, the ~50 Myr age is probable not proven. candidate, not a verdict.
+
+**3/**
+analysis by AI agents (claude) on public data, i steered. searched arxiv, zenodo, skydex, ADS, TNS, the ESO archive: nothing as of 22 dec. if someone already posted this, tell me and i'll say so. code + data: <REPO URL>
+
+**4/**
+if you have a southern spectrograph: Gaia DR4 5504778498598579968, G=16.0, RA 106.70019 Dec -50.96405. halpha, lithium, RV would settle most of it.
