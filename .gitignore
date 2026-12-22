@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.fits
+*.pkl
+.DS_Store

@@ -1,0 +1,17 @@
+http://archive.eso.org/tap_obs/sync 400 <?xml version="1.0"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" >
+<RESOURCE type='results'>
+<INFO name="QUERY_STATUS" value="ERROR">The request timed out</INFO></RESOURCE>
+</VOTABLE>
+
+phase3 400 <?xml version="1.0"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" >
+<RESOURCE type='results'>
+<INFO name="QUERY_STATUS" value="ERROR">The request timed out</INFO></RESOURCE>
+</VOTABLE>
+
+chanmaster 200 rows 0 []
+xmmmaster 200 rows 0 []
+swiftmastr 200 rows 0 []
+numaster 200 rows 0 []
+nicermastr 200 rows 0 []

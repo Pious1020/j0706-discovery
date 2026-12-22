@@ -1,0 +1,13 @@
+## Gemini 403 
+Login Required. Please visit https://archive.gemini.edu/login
+
+Unfortunately, and like many on line data repositories, the Gemini Observatory
+Archive has been subject to a massive increase in excessive and/or malicious
+requests, often associated with AI training robots and associated malware. 
+Your
+## HEASARC 200 [('chanmaster', 200, 5), ('xmmmaster', 200, 5), ('swiftmastr', 200, 5), ('numaster', 200, 5), ('nicermastr', 200, 5)]
+## NOIRLab 200 [{"META":{"endpoint":"adv_search/find"},"PARAMETERS":{"limit":50,"default_limit":1000,"default_offset":0,"default_sort":"md5sum","oldest":null,"previd":null,"last":50,"json_payload":{"outfields":["instrument","proposal","caldat","exposure","ifilter","obs_type","proc_type"],"search":[["ra_min",106.6901,106.71010000000001],["dec_min",-50.9739,-50.953900000000004]]}},"HEADER":{"obs_type":"category","ifilter":"category","proposal":"category","exposure":"np.float64","instrument":"category","caldat":"datetime64","proc_type":"category","file:obs_type":"category","file:ifilter":"category","file:proposal":"category","file:exposure":"np.float64","file:instrument":"category","file:caldat":"datetime64",
+## ALMA 200 target_name,s_ra,s_dec,proposal_id,band_list,t_min
+
+## MAST 200 {('GALEX', 'GALEX'): 2, ('HLSP', 'Photometer'): 40, ('TESS', 'Photometer'): 11}
+## ESO ERR ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'archive.eso.org\', port=443): Max retries exceeded with url: /tap_obs/sync (Caused by ReadTi
