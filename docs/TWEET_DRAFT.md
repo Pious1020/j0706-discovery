@@ -7,7 +7,7 @@ Wording is deliberately "candidate": the data support the event, not the cause.
 A quiet red dwarf 544 light-years away, 2MASS J07064804-5057505, switched on in mid-2019. Bare star until April, then hot ~900 K dust, a big blue/UV excess and calcium emission, as if material is falling on it. Still glowing in Nov 2026. Candidate, from public archives. 🧵
 
 **2/**
-Two readings: a planet or planetesimal shredded near the star, or a hidden cold disc that restarted (the disc is the main rival). The star is known (SIMBAD: emission-line star); the 2019 switch-on isn't, as far as I can find. I can't separate them without a spectrum. Caveats: the calcium emission is ~5 sigma, the ~50 Myr age is probable not proven, an unseen close companion isn't excluded.
+Two readings: a planet or planetesimal shredded near the star, or a hidden cold disc that restarted (the main rival). The star is catalogued; the 2019 switch-on isn't, as far as I can find. Calcium emission ~5 sigma, age ~50 Myr probable not proven.
 
 **3/**
 Built from WISE, Gaia DR4, TESS, SkyMapper, SPHEREx by AI agents (Claude) under my direction. I found no earlier report of the switch-on in arXiv, Zenodo, Skydex, ADS or the ESO archive. TNS, Gemini, rubin.community: couldn't check. Prior work? Tell me. Code/data: <REPO URL>
