@@ -5,6 +5,8 @@
 **2MASS J07064804-5057505 = Gaia DR4 5504778498598579968** (RA 106.70019, Dec -50.96405).
 M3.5 dwarf, G = 16.04, 166.9 pc (544 light years). Found 22 December 2026 in public archives only.
 
+**Cite as:** Singh, P. (2026), J0706-5057 v0.1.0, Zenodo, [doi:10.5281/zenodo.25543987](https://doi.org/10.5281/zenodo.25543987)
+
 **Status: unrefereed candidate, not peer reviewed, no spectrum yet. Not submitted to any journal or ATel as of 22 Dec 2026.**
 
 ## One-paragraph summary

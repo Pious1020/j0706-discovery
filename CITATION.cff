@@ -8,6 +8,7 @@ repository-code: "https://github.com/Pious1020/j0706-discovery"
 license: MIT
 date-released: "2026-12-22"
 version: "0.1.0"
+doi: 10.5281/zenodo.25543987
 keywords:
   - M dwarf
   - circumstellar dust
